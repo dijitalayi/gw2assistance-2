@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+<defs><pattern id="g" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#2b2f34"/></pattern></defs>
+<rect width="900" height="220" rx="10" fill="#17191c"/><rect width="900" height="220" rx="10" fill="url(#g)"/>
+<rect x="40" y="36" width="10" height="10" fill="#f0602c"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14"><text x="62" y="46" fill="#f0602c" letter-spacing="2">COMPANION DASHBOARD</text>
+<text x="40" y="188" fill="#9aa0a6">NEXT.JS  /  TYPESCRIPT  /  TAILWIND  /  LEAFLET</text></g>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800" font-size="48"><text x="38" y="106" fill="#f0602c">GUILD WARS 2</text><text x="38" y="154" fill="#ffffff">ASSISTANT</text></g>
+<g stroke="#f0602c" fill="none" stroke-width="2" opacity=".8"><path d="M720 40l70 70-70 70-70-70z"/><path d="M720 68l42 42-42 42-42-42z" opacity=".6"/></g><rect x="710" y="100" width="20" height="20" fill="#f0602c" transform="rotate(45 720 110)"/>
+</svg>
